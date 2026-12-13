@@ -32,7 +32,7 @@ So, I did what so many naive coders do nowadays and just gave coding it with AI 
 - Package things up nicely (so that any person with a beefy GPU can install this)
 
 ### Editor (`app`)
-- PWA capabilities (would make the webapp installable
+- PWA capabilities (would make the webapp installable)
 - Clean rewrite (current React code works, but is a PITA to maintain; would like to switch to Svelte)
 - Desktop app (even though the app works fully local
 
