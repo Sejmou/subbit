@@ -11,7 +11,7 @@ At this point in time, `subbit` consists of two separate components in subdirect
 Unlike many open-source tools, `subbit` also
 
 - covers diarization (i.e. assigning sections to speakers)
-- works with human- and machine-readable project files in JSON format internally that can be exported into several formats (even Excel lol; if one isn't supported, just let an AI agent figure it out lol)
+- works with human- and machine-readable project files in JSON format internally that can be exported into several formats (even Excel; if one isn't supported, just let an AI agent figure it out 😉)
 - the comes with a lot of keyboard shortcuts to make things as friction-less as possible
 
 ## Why?
@@ -34,7 +34,7 @@ So, I did what so many naive coders do nowadays and just gave coding it with AI 
 ### Editor (`app`)
 - PWA capabilities (would make the webapp installable)
 - Clean rewrite (current React code works, but is a PITA to maintain; would like to switch to Svelte)
-- Desktop app (even though the app works fully local
+- Desktop app
 
 ## Non-goals (out-of-scope)
 - transcription in browser (feels like quite a PITA, as of 2026-12-13 at least lol)
