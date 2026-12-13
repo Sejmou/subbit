@@ -3,10 +3,10 @@
 This is a toolkit for fully local subbing of any kind of video you happen to possess. No third-party services/websites involved.
 
 ## Features
-At this point in time, `subbit` consists of two separate components:
+At this point in time, `subbit` consists of two separate components in subdirectories:
 
-1. A collection of scripts for fully local transcriptions (to make it fast, you'll probably need a fairly high-end NVIDIA GPU
-2. A subtitle editor that can be self-hosted as a web application
+1. `preprocessing`: A collection of scripts for fully local transcriptions (you'll have to install Python and a bunch of packages; to make it fast, you probably need a fairly high-end NVIDIA GPU as well)
+2. `app`: A subtitle editor that can be self-hosted as a web application
 
 Unlike many open-source tools, `subbit` also
 
@@ -28,11 +28,10 @@ So, I did what so many naive coders do nowadays and just gave coding it with AI 
 
 ## Future Goals (TODOs)
 
-### Local Preprocessing
+### Local Preprocessing (`preprocessing`)
 - Package things up nicely (so that any person with a beefy GPU can install this)
-- 
 
-### Editor
+### Editor (`app`)
 - PWA capabilities (would make the webapp installable
 - Clean rewrite (current React code works, but is a PITA to maintain; would like to switch to Svelte)
 - Desktop app (even though the app works fully local
